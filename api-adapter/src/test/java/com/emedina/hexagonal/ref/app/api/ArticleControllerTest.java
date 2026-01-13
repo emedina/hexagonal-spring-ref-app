@@ -28,8 +28,8 @@ import com.emedina.hexagonal.ref.app.application.query.GetAllArticlesQuery;
 import com.emedina.hexagonal.ref.app.shared.dto.ArticleDTO;
 import com.emedina.hexagonal.ref.app.shared.error.Error;
 import com.emedina.hexagonal.ref.app.shared.validation.ValidationError;
-import com.emedina.sharedkernel.command.core.CommandBus;
-import com.emedina.sharedkernel.query.core.QueryBus;
+import com.emedina.architecturekernel.command.core.CommandBus;
+import com.emedina.architecturekernel.query.core.QueryBus;
 
 import io.vavr.control.Either;
 import jakarta.servlet.http.HttpServletRequest;

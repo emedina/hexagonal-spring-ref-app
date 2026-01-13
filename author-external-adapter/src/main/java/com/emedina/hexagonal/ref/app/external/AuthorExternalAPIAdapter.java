@@ -5,7 +5,7 @@ import org.springframework.web.client.RestClient;
 import com.emedina.hexagonal.ref.app.application.ports.out.AuthorOutputPort;
 import com.emedina.hexagonal.ref.app.shared.dto.AuthorDTO;
 import com.emedina.hexagonal.ref.app.shared.error.Error;
-import com.emedina.sharedkernel.application.annotation.Adapter;
+import com.emedina.architecturekernel.application.annotation.Adapter;
 
 import io.vavr.control.Either;
 import lombok.RequiredArgsConstructor;

@@ -4,7 +4,7 @@ import java.util.List;
 
 import com.emedina.hexagonal.ref.app.shared.error.Error;
 import com.emedina.hexagonal.ref.app.shared.validation.Validations;
-import com.emedina.sharedkernel.query.Query;
+import com.emedina.architecturekernel.query.Query;
 
 import io.vavr.control.Validation;
 import lombok.AccessLevel;

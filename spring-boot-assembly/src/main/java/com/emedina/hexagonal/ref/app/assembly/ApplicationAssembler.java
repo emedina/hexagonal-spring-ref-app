@@ -1,8 +1,8 @@
 package com.emedina.hexagonal.ref.app.assembly;
 
-import com.emedina.sharedkernel.application.annotation.Adapter;
-import com.emedina.sharedkernel.application.annotation.ApplicationService;
-import com.emedina.sharedkernel.domain.service.annotation.DomainService;
+import com.emedina.architecturekernel.application.annotation.Adapter;
+import com.emedina.architecturekernel.application.annotation.ApplicationService;
+import com.emedina.architecturekernel.domain.service.annotation.DomainService;
 import org.springframework.context.annotation.Bean;
 import org.springframework.context.annotation.ComponentScan;
 import org.springframework.context.annotation.Configuration;

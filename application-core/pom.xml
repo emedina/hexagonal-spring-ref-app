@@ -6,7 +6,7 @@
     <parent>
         <groupId>io.github.emedina</groupId>
         <artifactId>hexagonal-spring-ref-app</artifactId>
-        <version>0.0.1</version>
+        <version>1.1.0</version>
     </parent>
 
     <name>Hexagonal Spring Ref App - Application Core</name>
@@ -21,33 +21,33 @@
     </modules>
 
     <properties>
-        <shared-kernel-domain.version>1.0.0</shared-kernel-domain.version>
-        <shared-kernel-transactional.version>1.0.0</shared-kernel-transactional.version>
-        <shared-kernel-command-either-bus.version>1.0.0</shared-kernel-command-either-bus.version>
-        <shared-kernel-query-either-bus.version>1.0.0</shared-kernel-query-either-bus.version>
+        <architecture-kernel-domain.version>1.1.0</architecture-kernel-domain.version>
+        <architecture-kernel-transactional.version>1.1.0</architecture-kernel-transactional.version>
+        <architecture-kernel-command-either-bus.version>1.1.0</architecture-kernel-command-either-bus.version>
+        <architecture-kernel-query-either-bus.version>1.1.0</architecture-kernel-query-either-bus.version>
     </properties>
 
     <dependencies>
         <!-- Common dependencies -->
         <dependency>
             <groupId>io.github.emedina</groupId>
-            <artifactId>shared-kernel-domain</artifactId>
-            <version>${shared-kernel-domain.version}</version>
+            <artifactId>architecture-kernel-domain</artifactId>
+            <version>${architecture-kernel-domain.version}</version>
         </dependency>
         <dependency>
             <groupId>io.github.emedina</groupId>
-            <artifactId>shared-kernel-query-either-bus</artifactId>
-            <version>${shared-kernel-query-either-bus.version}</version>
+            <artifactId>architecture-kernel-query-either-bus</artifactId>
+            <version>${architecture-kernel-query-either-bus.version}</version>
         </dependency>
         <dependency>
             <groupId>io.github.emedina</groupId>
-            <artifactId>shared-kernel-command-either-bus</artifactId>
-            <version>${shared-kernel-command-either-bus.version}</version>
+            <artifactId>architecture-kernel-command-either-bus</artifactId>
+            <version>${architecture-kernel-command-either-bus.version}</version>
         </dependency>
         <dependency>
             <groupId>io.github.emedina</groupId>
-            <artifactId>shared-kernel-transactional</artifactId>
-            <version>${shared-kernel-transactional.version}</version>
+            <artifactId>architecture-kernel-transactional</artifactId>
+            <version>${architecture-kernel-transactional.version}</version>
         </dependency>
 
         <!-- Exceptional/Agreed 3rd party libraries -->

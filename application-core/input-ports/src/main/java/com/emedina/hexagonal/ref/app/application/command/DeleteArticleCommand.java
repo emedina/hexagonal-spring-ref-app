@@ -6,7 +6,7 @@ import lombok.Getter;
 import lombok.RequiredArgsConstructor;
 import lombok.experimental.Accessors;
 import com.emedina.hexagonal.ref.app.shared.error.Error;
-import com.emedina.sharedkernel.command.Command;
+import com.emedina.architecturekernel.command.Command;
 
 import java.util.List;
 

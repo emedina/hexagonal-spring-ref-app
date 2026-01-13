@@ -2,8 +2,8 @@ package com.emedina.hexagonal.ref.app.assembly;
 
 import com.emedina.command.spring.SpringCommandBus;
 import com.emedina.query.spring.SpringQueryBus;
-import com.emedina.sharedkernel.command.core.CommandBus;
-import com.emedina.sharedkernel.query.core.QueryBus;
+import com.emedina.architecturekernel.command.core.CommandBus;
+import com.emedina.architecturekernel.query.core.QueryBus;
 import org.springframework.context.ApplicationContext;
 import org.springframework.context.annotation.Bean;
 import org.springframework.context.annotation.Configuration;

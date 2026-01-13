@@ -6,14 +6,14 @@
     <parent>
         <groupId>io.github.emedina</groupId>
         <artifactId>hexagonal-spring-ref-app</artifactId>
-        <version>0.0.1</version>
+        <version>1.1.0</version>
     </parent>
 
     <name>Hexagonal Spring Ref App - External Adapter for Authors</name>
     <artifactId>hexagonal-spring-ref-app-author-external-adapter</artifactId>
 
     <properties>
-        <spring.version>7.0.2</spring.version>
+        <spring.version>7.1.1</spring.version>
     </properties>
 
     <dependencies>

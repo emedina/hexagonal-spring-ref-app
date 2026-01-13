@@ -4,7 +4,7 @@ import io.vavr.control.Either;
 import com.emedina.hexagonal.ref.app.domain.entities.Article;
 import com.emedina.hexagonal.ref.app.domain.entities.ArticleId;
 import com.emedina.hexagonal.ref.app.shared.error.Error;
-import com.emedina.sharedkernel.domain.repository.annotation.Repository;
+import com.emedina.architecturekernel.domain.repository.annotation.Repository;
 
 import java.util.List;
 

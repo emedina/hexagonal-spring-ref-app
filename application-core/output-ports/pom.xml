@@ -6,7 +6,7 @@
     <parent>
         <groupId>io.github.emedina</groupId>
         <artifactId>hexagonal-spring-ref-app-application-core</artifactId>
-        <version>0.0.1</version>
+        <version>1.1.0</version>
     </parent>
 
     <name>Hexagonal Spring Ref App - Application Core - Output Ports</name>

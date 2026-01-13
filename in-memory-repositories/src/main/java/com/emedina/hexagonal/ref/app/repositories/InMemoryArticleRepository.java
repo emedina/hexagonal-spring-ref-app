@@ -7,7 +7,7 @@ import com.emedina.hexagonal.ref.app.domain.entities.Article;
 import com.emedina.hexagonal.ref.app.domain.entities.ArticleId;
 import com.emedina.hexagonal.ref.app.domain.repositories.ArticleRepository;
 import com.emedina.hexagonal.ref.app.shared.error.Error;
-import com.emedina.sharedkernel.application.annotation.Adapter;
+import com.emedina.architecturekernel.application.annotation.Adapter;
 
 import java.util.List;
 import java.util.Map;

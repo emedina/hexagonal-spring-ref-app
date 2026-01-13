@@ -1,7 +1,7 @@
 # 🔷 Hexagonal Spring Reference Application
 
 ![License](https://img.shields.io/badge/License-MIT-blue.svg)
-![Java Version](https://img.shields.io/badge/Java-25-blue)
+![Java Version](https://img.shields.io/badge/Java-27-blue)
 ![Test Coverage](https://img.shields.io/badge/coverage-90%25-brightgreen)
 
 A comprehensive reference implementation of the Hexagonal Architecture (Ports and Adapters) pattern using the Spring ecosystem, demonstrating clean separation of concerns and domain-driven design principles.
@@ -59,7 +59,7 @@ Add the project as a dependency to your `pom.xml`:
 <dependency>
     <groupId>io.github.emedina</groupId>
     <artifactId>hexagonal-spring-ref-app</artifactId>
-    <version>0.0.1</version>
+    <version>1.1.0</version>
 </dependency>
 ```
 
@@ -243,28 +243,28 @@ Configuration is managed via `application.yaml` in test resources, allowing cust
 
 ## 📋 Dependencies
 
-| Dependency | Version | Purpose |
-|------------|---------|---------|
-| **Spring Boot** | 4.0.1 | Core Spring Boot framework |
-| **Java** | 25+ | Runtime platform |
-| **Vavr** | 0.11.0 | Functional programming with Either |
-| **Lombok** | 1.18.42 | Boilerplate code reduction |
-| **MapStruct** | 1.6.3 | Object mapping |
-| **Shared Kernel** | 1.0.0 | Common components |
+| Dependency              | Version | Purpose                            |
+|-------------------------|---------|------------------------------------|
+| **Spring Boot**         | 4.2.1   | Core Spring Boot framework         |
+| **Java**                | 27+     | Runtime platform                   |
+| **Vavr**                | 1.1.0   | Functional programming with Either |
+| **Lombok**              | 1.18.48 | Boilerplate code reduction         |
+| **MapStruct**           | 1.6.3   | Object mapping                     |
+| **Architecture Kernel** | 1.1.0   | Common components                  |
 
 ### Test Dependencies
 
-| Dependency | Version | Purpose |
-|------------|---------|---------|
-| **JUnit Jupiter** | 6.0.2 | Testing framework |
-| **Mockito** | 5.21.0 | Mocking framework |
-| **AssertJ** | 3.27.6 | Fluent assertions |
-| **SLF4J** | 2.0.17 | Logging framework |
-| **ArchUnit Hexagonal** | 1.0.0 | Architecture tests for hexagonal validation |
+| Dependency             | Version | Purpose                                     |
+|------------------------|---------|---------------------------------------------|
+| **JUnit Jupiter**      | 6.1.3   | Testing framework                           |
+| **Mockito**            | 5.25.0  | Mocking framework                           |
+| **AssertJ**            | 3.27.7  | Fluent assertions                           |
+| **SLF4J**              | 2.0.17  | Logging framework                           |
+| **ArchUnit Hexagonal** | 1.1.0   | Architecture tests for hexagonal validation |
 
 ## 🔧 Build Requirements
 
-- **Java 25+**
+- **Java 27+**
 - **Maven 3.9+**
 - **Spring Boot 4.0.1+**
 

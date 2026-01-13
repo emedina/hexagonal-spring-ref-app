@@ -5,7 +5,7 @@
 
     <groupId>io.github.emedina</groupId>
     <artifactId>hexagonal-spring-ref-app</artifactId>
-    <version>0.0.1</version>
+    <version>1.1.0</version>
     <packaging>pom</packaging>
 
     <name>Hexagonal Spring Ref App</name>
@@ -19,33 +19,33 @@
     </scm>
 
     <properties>
-        <java.version>25</java.version>
-        <maven.compiler.source>25</maven.compiler.source>
-        <maven.compiler.target>25</maven.compiler.target>
+        <java.version>27</java.version>
+        <maven.compiler.source>27</maven.compiler.source>
+        <maven.compiler.target>27</maven.compiler.target>
         <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
 
-        <!-- Enable full annotation processing for Lombok with JDK 25 -->
+        <!-- Enable full annotation processing for Lombok with JDK 27 -->
         <maven.compiler.proc>full</maven.compiler.proc>
 
-        <maven-compiler-plugin.version>3.14.1</maven-compiler-plugin.version>
-        <versions-maven-plugin.version>2.20.1</versions-maven-plugin.version>
+        <maven-compiler-plugin.version>3.16.0</maven-compiler-plugin.version>
+        <versions-maven-plugin.version>2.26.0</versions-maven-plugin.version>
         <maven-source-plugin.version>3.4.0</maven-source-plugin.version>
 
-        <spring-boot.version>4.0.1</spring-boot.version>
-        <vavr.version>0.11.0</vavr.version>
-        <lombok.version>1.18.42</lombok.version>
+        <spring-boot.version>4.2.1</spring-boot.version>
+        <vavr.version>1.1.0</vavr.version>
+        <lombok.version>1.18.48</lombok.version>
         <mapstruct.version>1.6.3</mapstruct.version>
 
-        <shared-kernel.version>1.0.0</shared-kernel.version>
+        <architecture-kernel.version>1.1.0</architecture-kernel.version>
 
         <!-- Test Dependencies -->
-        <junit-jupiter.version>6.0.2</junit-jupiter.version>
-        <mockito.version>5.21.0</mockito.version>
-        <assertj.version>3.27.6</assertj.version>
+        <junit-jupiter.version>6.1.3</junit-jupiter.version>
+        <mockito.version>5.25.0</mockito.version>
+        <assertj.version>3.27.7</assertj.version>
         <slf4j.version>2.0.17</slf4j.version>
 
         <!-- Plugins -->
-        <jacoco-maven-plugin.version>0.8.14</jacoco-maven-plugin.version>
+        <jacoco-maven-plugin.version>0.8.16</jacoco-maven-plugin.version>
         <maven-surefire-plugin.version>3.5.4</maven-surefire-plugin.version>
     </properties>
 

@@ -2,8 +2,8 @@ package com.emedina.hexagonal.ref.app.application.ports.in;
 
 import com.emedina.hexagonal.ref.app.application.command.UpdateArticleCommand;
 import com.emedina.hexagonal.ref.app.shared.error.Error;
-import com.emedina.sharedkernel.application.annotation.UseCase;
-import com.emedina.sharedkernel.command.core.CommandHandler;
+import com.emedina.architecturekernel.application.annotation.UseCase;
+import com.emedina.architecturekernel.command.core.CommandHandler;
 
 /**
  * Use case to update an article.

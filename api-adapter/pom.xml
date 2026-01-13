@@ -6,19 +6,19 @@
     <parent>
         <groupId>io.github.emedina</groupId>
         <artifactId>hexagonal-spring-ref-app</artifactId>
-        <version>0.0.1</version>
+        <version>1.1.0</version>
     </parent>
 
     <name>Hexagonal Spring Ref App - API Adapter</name>
     <artifactId>hexagonal-spring-ref-app-api-adapter</artifactId>
 
     <properties>
-        <spring-boot.version>4.0.1</spring-boot.version>
-        <springdoc.version>3.0.1</springdoc.version>
+        <spring-boot.version>4.2.1</spring-boot.version>
+        <springdoc.version>3.3.0</springdoc.version>
         <lombok-mapstruct-binding.version>0.2.0</lombok-mapstruct-binding.version>
 
-        <shared-kernel-command-either-bus.version>1.0.0</shared-kernel-command-either-bus.version>
-        <shared-kernel-query-either-bus.version>1.0.0</shared-kernel-query-either-bus.version>
+        <architecture-kernel-command-either-bus.version>1.1.0</architecture-kernel-command-either-bus.version>
+        <architecture-kernel-query-either-bus.version>1.1.0</architecture-kernel-query-either-bus.version>
     </properties>
 
     <dependencyManagement>
@@ -69,13 +69,13 @@
         <!-- Command & Query Bus dependencies -->
         <dependency>
             <groupId>io.github.emedina</groupId>
-            <artifactId>shared-kernel-query-either-bus</artifactId>
-            <version>${shared-kernel-query-either-bus.version}</version>
+            <artifactId>architecture-kernel-query-either-bus</artifactId>
+            <version>${architecture-kernel-query-either-bus.version}</version>
         </dependency>
         <dependency>
             <groupId>io.github.emedina</groupId>
-            <artifactId>shared-kernel-command-either-bus</artifactId>
-            <version>${shared-kernel-command-either-bus.version}</version>
+            <artifactId>architecture-kernel-command-either-bus</artifactId>
+            <version>${architecture-kernel-command-either-bus.version}</version>
         </dependency>
 
         <dependency>

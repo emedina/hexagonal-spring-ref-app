@@ -5,8 +5,8 @@ import com.emedina.hexagonal.ref.app.application.ports.in.UpdateArticleUseCase;
 import com.emedina.hexagonal.ref.app.application.ports.out.AuthorOutputPort;
 import com.emedina.hexagonal.ref.app.domain.repositories.ArticleRepository;
 import com.emedina.hexagonal.ref.app.shared.error.Error;
-import com.emedina.sharedkernel.application.annotation.ApplicationService;
-import com.emedina.sharedkernel.transactional.Transactional;
+import com.emedina.architecturekernel.application.annotation.ApplicationService;
+import com.emedina.architecturekernel.transactional.Transactional;
 
 import io.vavr.control.Either;
 import lombok.RequiredArgsConstructor;
